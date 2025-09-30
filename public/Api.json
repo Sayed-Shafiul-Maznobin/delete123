@@ -9,7 +9,7 @@
   },
   {
     "id": 2,
-    "customerImage": "https://randomuser.me/api/portraits/women/22.jpg",
+    "customerImage": "https://randomuser.me/api/portraits/men/11.jpg",
     "customerName": "Mita Khatun",
     "problemDescription": "Mobile screen cracked and needs replacement.",
     "priority": "medium",
@@ -25,7 +25,7 @@
   },
   {
     "id": 4,
-    "customerImage": "https://randomuser.me/api/portraits/women/44.jpg",
+    "customerImage": "https://randomuser.me/api/portraits/men/11.jpg",
     "customerName": "Rokeya Begum",
     "problemDescription": "Printer not printing properly, ink spreading.",
     "priority": "medium",
@@ -41,7 +41,7 @@
   },
   {
     "id": 6,
-    "customerImage": "https://randomuser.me/api/portraits/women/66.jpg",
+    "customerImage": "https://randomuser.me/api/portraits/men/11.jpg",
     "customerName": "Nusrat Jahan",
     "problemDescription": "Software not responding after installation.",
     "priority": "low",
