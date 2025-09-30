@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "customerImage": "https://randomuser.me/api/portraits/men/11.jpg",
+    "customerName": "Rahim Uddin",
+    "problemDescription": "Laptop suddenly shuts down after 10 minutes of use.",
+    "priority": "high",
+    "status": "all"
+  },
+  {
+    "id": 2,
+    "customerImage": "https://randomuser.me/api/portraits/women/22.jpg",
+    "customerName": "Mita Khatun",
+    "problemDescription": "Mobile screen cracked and needs replacement.",
+    "priority": "medium",
+    "status": "all"
+  },
+  {
+    "id": 3,
+    "customerImage": "https://randomuser.me/api/portraits/men/33.jpg",
+    "customerName": "Jamal Hossain",
+    "problemDescription": "Internet connection dropping frequently.",
+    "priority": "low",
+    "status": "all"
+  },
+  {
+    "id": 4,
+    "customerImage": "https://randomuser.me/api/portraits/women/44.jpg",
+    "customerName": "Rokeya Begum",
+    "problemDescription": "Printer not printing properly, ink spreading.",
+    "priority": "medium",
+    "status": "all"
+  },
+  {
+    "id": 5,
+    "customerImage": "https://randomuser.me/api/portraits/men/55.jpg",
+    "customerName": "Karim Ali",
+    "problemDescription": "Phone battery draining very fast.",
+    "priority": "high",
+    "status": "all"
+  },
+  {
+    "id": 6,
+    "customerImage": "https://randomuser.me/api/portraits/women/66.jpg",
+    "customerName": "Nusrat Jahan",
+    "problemDescription": "Software not responding after installation.",
+    "priority": "low",
+    "status": "all"
+  }
+]
